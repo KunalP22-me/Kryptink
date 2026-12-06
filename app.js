@@ -26,6 +26,7 @@ app.use((req, res, next) => {
     next();
 });
 
+
 // Mount routes
 app.use("/", roomRoutes);
 app.use("/", noteRoutes);
