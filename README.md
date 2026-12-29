@@ -172,6 +172,7 @@ roomSchema.pre("findOneAndDelete", async function () {
 });
 ```
 
+
 ### 3. NoSQL Injection & Prototype Sanitization
 All incoming payloads and query parameters are stripped of MongoDB operator syntax (`$` / `.`):
 ```javascript
@@ -206,6 +207,7 @@ const sanitizeOptions = {
 
 ---
 
+
 ## 🛠️ Tech Stack & Libraries
 
 - **Backend**: [Express.js](https://expressjs.com/) on [Node.js](https://nodejs.org/)
@@ -225,6 +227,7 @@ const sanitizeOptions = {
 
 ---
 
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
@@ -235,6 +238,7 @@ Contributions, issues, and feature requests are welcome!
 5. Open a Pull Request
 
 ---
+
 
 ## 📄 License
 
